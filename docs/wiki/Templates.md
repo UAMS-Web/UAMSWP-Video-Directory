@@ -1,5 +1,3 @@
-Written against v1.1.2.
-
 The plugin ships two templates in `templates/`, and uses each one only when the active theme has no template of its own for that page.
 
 ## Which template loads

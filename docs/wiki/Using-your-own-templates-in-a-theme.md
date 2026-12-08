@@ -1,5 +1,3 @@
-Written against v1.1.2.
-
 A theme can show videos with its own markup instead of the plugin's. The plugin uses its own template only when the theme has none, so adding the file to the theme is all it takes.
 
 1. **Copy the template** you want to change from the plugin's `templates/` folder into the theme's folder (the child theme's, when there is one):

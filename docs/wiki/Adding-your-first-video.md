@@ -1,5 +1,3 @@
-Written against v1.1.2.
-
 At the end of this page the site has one published video with a category, shown on its own page and listed in the video archive.
 
 1. **Activate the plugin** under *Plugins*. A **Videos** item, with a video-camera icon, appears in the admin menu. Activation also flushes the rewrite rules, so video URLs resolve straight away.

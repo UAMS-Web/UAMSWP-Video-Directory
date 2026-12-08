@@ -1,5 +1,3 @@
-Written against v1.1.2.
-
 - [A video page answers 404](#a-video-page-answers-404)
 - [The video page has no banner or breadcrumbs](#the-video-page-has-no-banner-or-breadcrumbs)
 - [A change to the plugin's template does not show](#a-change-to-the-plugins-template-does-not-show)
