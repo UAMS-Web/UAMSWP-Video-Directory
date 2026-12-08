@@ -1,5 +1,3 @@
-Written against v1.1.2.
-
 The plugin registers one post type and one taxonomy on the `init` hook. Neither has a settings screen; everything below is fixed in the code.
 
 ## The `video` post type
