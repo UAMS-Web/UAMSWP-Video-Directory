@@ -47,10 +47,7 @@ class UAMSWP_Video_Directory_Custom_Templates
         /** @var WP_Post $post */
         global $post;
         $found = locate_template('single-video.php');
-        // Equivalent mutants: the post type and `locate_template()`'s result are always strings,
-        // so no input tells `==` from `===` apart.
-        // @pest-mutate-ignore:EqualToIdentical
-        if ($post->post_type == 'video' && $found == '') {
+        if ($post->post_type === 'video' && $found === '') {
             $single_template = plugin_dir_path(__DIR__).'templates/single-video.php';
         }
 
